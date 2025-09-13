@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "AudioRecorderApp",
+    "slug": "audiorecorderapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app needs microphone access to record audio."
+      }
+    },
+    "android": {
+      "permissions": [
+        "RECORD_AUDIO"
+      ],
+      "package": "com.suvaneethan.audiorecorderapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b82639d7-e5c9-48e3-968e-0d1829a3de5f"
+      }
+    }
+  }
+}
